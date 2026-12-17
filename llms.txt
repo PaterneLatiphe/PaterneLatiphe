@@ -1,6 +1,6 @@
-# Relwende Paterne Latiphe KABORE — PaterneLatiphe
+# Relwende Paterne Latiphe KABORE · PaterneLatiphe
 
-> Prof de philosophie et développeur à Ouagadougou, Burkina Faso. Petits chemins de lumière, en ligne comme hors ligne : desktop, web et IA. Portfolio : https://paternelatiphe.github.io/PaterneLatiphe/
+> Prof de philosophie et développeur au Burkina Faso. Petits chemins de lumière, en ligne comme hors ligne : desktop, web et IA. Portfolio : https://paternelatiphe.github.io/PaterneLatiphe/
 
 URL canonique : https://paternelatiphe.github.io/PaterneLatiphe/
 Langue : français (fr-FR)
@@ -11,15 +11,15 @@ Langue : français (fr-FR)
 - Pseudo / marque publique : PaterneLatiphe (monogramme : PL)
 - Titre du portfolio : PaterneLatiphe World
 - Métier : enseignant de philosophie et développeur
-- Localisation : Ouagadougou, Burkina Faso
+- Localisation : Burkina Faso
 - E-mail public : kaborepaterne26@gmail.com
 - Profil GitHub : https://github.com/PaterneLatiphe
 - Dépôt source du portfolio : https://github.com/PaterneLatiphe/PaterneLatiphe
-- Contributions GitHub : 262 contributions publiques depuis décembre 2023 (les contributions privées ne sont pas comptées)
+- Contributions GitHub : 785 contributions depuis décembre 2023
 
 ## Résumé
 
-Relwende Paterne Latiphe KABORE, dit PaterneLatiphe, enseigne la philosophie le jour et développe le soir. La philosophie comme boussole, le code comme outil : il conçoit des applications desktop, web et IA, simples et testées, en ligne comme hors ligne. Six projets, une même exigence. Il observe d’abord l’usage, puis il trace, vérifie et laisse une trace. SIRANIN veut dire « petit chemin » en dioula.
+Relwende Paterne Latiphe KABORE, dit PaterneLatiphe, enseigne la philosophie le jour et développe le soir. La philosophie comme boussole, le code comme outil : il conçoit des applications desktop, web et IA, simples et testées, en ligne comme hors ligne. Neuf projets, une même exigence. Il observe d’abord l’usage, puis il trace, vérifie et laisse une trace. SIRANIN veut dire « petit chemin » en dioula.
 
 ## Compétences
 
@@ -30,6 +30,9 @@ C#, JavaScript, TypeScript, PHP, Java, C++, Python, Electron, React, Vite, Tailw
 - ACSF Desktop : logiciel de gestion pour le suivi des personnes accompagnées par ACSF-AFRIQUE SARL (dossiers, agenda à deux origines de rendez-vous, catalogue d’offres, rapports exportables en Excel). Electron, React, TypeScript, AG Grid et SQLite embarqué. Dépôt privé ; démo sur demande à kaborepaterne26@gmail.com.
 - SIRANIN : logiciel de gestion scolaire hors ligne pour un établissement privé du Burkina Faso (scolarité, notes et bulletins, caisse multi-guichets, recouvrement, paie SYSCOHADA). 82/82 tests et simulation de 2 080 élèves sur 52 classes. Dépôt privé ; démo sur demande.
 - KLink : réseau social agricole en PWA (fil d’actualité, récits, marché, groupes, messagerie, alertes météo et prix), pensé pour un téléphone d’entrée de gamme et une connexion incertaine. React, Vite, Tailwind, Cloudflare Workers et D1, messages chiffrés de bout en bout. 282/282 tests, Lighthouse 1,00. Dépôt privé ; démo sur demande.
+- RH Book : gestion des ressources humaines (personnel, congés, présence, paie, recrutement) avec synchronisation desktop. Django et Python. Dépôt privé ; démo sur demande.
+- Canal Educom : plateforme éditoriale consacrée à l’éducation, en développement. Dépôt privé ; démo sur demande.
+- opencode-vibecoder-last-method : méthode de travail pour des équipes d’agents IA seniors (routage des experts, délégation, contrats de sortie, ADR, relecture), publiée comme skill OpenCode en français et en anglais. https://github.com/PaterneLatiphe/opencode-vibecoder-last-method
 - ProfIA BF (MonProf) : PWA de révision pour le BEPC et le BAC avec leçons, flashcards, cartes mentales, quiz, tableau de bord et assistant IA (API Groq, reconnaissance vocale). Démo : https://mon-prof-five.vercel.app
 - BiblioFaso : amorce de projet public, README initial et workflow GitHub Actions de construction d’un APK ; périmètre fonctionnel à préciser. https://github.com/PaterneLatiphe/BiblioFaso
 - Snake-Evolved : jeu Snake simple, projet public de loisir. https://github.com/PaterneLatiphe/Snake-Evolved
